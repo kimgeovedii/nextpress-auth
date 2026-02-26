@@ -1,16 +1,17 @@
-# E-Office Template
+#NextPress Starter Template
 
+Full-stack starter template with Next.js and Express.js
 Monorepo template untuk pengembangan aplikasi full-stack. Terdiri dari dua project terpisah dengan arsitektur feature-based.
 
-| Project        | Stack                                              | Port |
-| -------------- | -------------------------------------------------- | ---- |
-| `e-office-be/` | Express.js 5 · TypeScript · Prisma 7 · Redis       | 5000 |
-| `e-office-fe/` | Next.js 16 · TypeScript · Tailwind CSS 4 · Zustand | 3000 |
+| Project     | Stack                                              | Port |
+| ----------- | -------------------------------------------------- | ---- |
+| `backend/`  | Express.js 5 · TypeScript · Prisma 7 · Redis       | 5000 |
+| `frontend/` | Next.js 16 · TypeScript · Tailwind CSS 4 · Zustand | 3000 |
 
 Dokumentasi masing-masing project:
 
-- [Backend README](./e-office-be/README.md)
-- [Frontend README](./e-office-fe/README.md)
+- [Backend README](./backend/README.md)
+- [Frontend README](./frontend/README.md)
 
 ---
 
